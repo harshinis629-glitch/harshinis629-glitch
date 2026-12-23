@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hi, I'm Harshini 👋
 
 ### Aspiring Software Engineer | Backend Developer | AI/ML Enthusiast
