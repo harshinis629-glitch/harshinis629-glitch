@@ -29,7 +29,7 @@ MySQL | MongoDB | SQLite | Redis
 Machine Learning | Deep Learning | Generative AI | RAG | Agentic AI
 
 **Tools**
-Git | GitHub | Docker
+Git | GitHub 
 
 ### 📌 Featured Projects
 
